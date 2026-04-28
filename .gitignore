@@ -1,0 +1,40 @@
+# Node & package manager
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Caches and logs
+.cache/
+coverage/
+*.log
+.eslintcache
+
+# Misc
+npm-debug.log*
+logs/
+*.pid
+*.seed
+
+# PM2
+pids/
+logs/
+
+# Optional: ignore local database files
+*.sqlite
+
